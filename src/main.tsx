@@ -11,47 +11,47 @@ const modules: Module[] = [
   {
     id: '01', title: 'Foundations of ABA', subtitle: 'The science, the language, the work', color: '#417765', tint: '#e8f0eb',
     lessons: [
-      { title: 'What is ABA?', file: '03Traning_Content/Module 1/Module1_Lesson1_WhatIsABA.txt' },
-      { title: 'Understanding behavior', file: '03Traning_Content/Module 1/Module1_Lesson2_Understanding Behavior.txt' },
-      { title: 'Why ABA is used', file: '03Traning_Content/Module 1/Module1_Lesson3_Why ABA Is Used.txt' },
-      { title: 'Participating in ABA services', file: '03Traning_Content/Module 1/Module1_Lesson4_How a BT_RBT Participates in ABA Services..txt' },
+      { title: 'What is ABA?', file: 'public/modules/03Traning_Content/Module 1/Module1_Lesson1_WhatIsABA.txt' },
+      { title: 'Understanding behavior', file: 'public/modules/03Traning_Content/Module 1/Module1_Lesson2_Understanding Behavior.txt' },
+      { title: 'Why ABA is used', file: 'public/modules/03Traning_Content/Module 1/Module1_Lesson3_Why ABA Is Used.txt' },
+      { title: 'Participating in ABA services', file: 'public/modules/03Traning_Content/Module 1/Module1_Lesson4_How a BT_RBT Participates in ABA Services..txt' },
     ],
-    assessment: { title: 'Module 1 knowledge check', file: '04Assessments/Module 1 Knowledge Check.txt' },
+    assessment: { title: 'Module 1 knowledge check', file: 'public/modules/04Assessments/Module 1 Knowledge Check.txt' },
   },
   {
     id: '02', title: 'The BT / RBT Role', subtitle: 'Responsibility, collaboration, ethics', color: '#b17850', tint: '#f5ece4',
     lessons: [
-      { title: 'Understanding roles', file: '03Traning_Content/Module 2/Module2_Lesson1_Understanding_Roles.txt' },
-      { title: 'Day-to-day responsibilities', file: '03Traning_Content/Module 2/Module2_Lesson2_Day_to_Day responsibilities.txt' },
-      { title: 'Treatment plans & supervision', file: '03Traning_Content/Module 2/Module2_Lesson3_Treatment_Plans_Supervision.txt' },
-      { title: 'Communication & documentation', file: '03Traning_Content/Module 2/Module2_Lesson4_Communication_Documentation.txt' },
-      { title: 'Ethics & professional boundaries', file: '03Traning_Content/Module 2/Module2_Lesson5_Ethics_and_Professional_Boundaries.txt' },
+      { title: 'Understanding roles', file: 'public/modules/03Traning_Content/Module 2/Module2_Lesson1_Understanding_Roles.txt' },
+      { title: 'Day-to-day responsibilities', file: 'public/modules/03Traning_Content/Module 2/Module2_Lesson2_Day_to_Day responsibilities.txt' },
+      { title: 'Treatment plans & supervision', file: 'public/modules/03Traning_Content/Module 2/Module2_Lesson3_Treatment_Plans_Supervision.txt' },
+      { title: 'Communication & documentation', file: 'public/modules/03Traning_Content/Module 2/Module2_Lesson4_Communication_Documentation.txt' },
+      { title: 'Ethics & professional boundaries', file: 'public/modules/03Traning_Content/Module 2/Module2_Lesson5_Ethics_and_Professional_Boundaries.txt' },
     ],
-    assessment: { title: 'Understanding the BT / RBT role', file: '04Assessments/Module2_Assesment_Understanding_the_BT_RBT_Role.txt' },
+    assessment: { title: 'Understanding the BT / RBT role', file: 'public/modules/04Assessments/Module2_Assesment_Understanding_the_BT_RBT_Role.txt' },
   },
   {
     id: '03', title: 'Data & Measurement', subtitle: 'Observe clearly. Record consistently.', color: '#57799a', tint: '#e9eef4',
     lessons: [
-      { title: 'Introduction to data collection', file: '03Traning_Content/Module 3/Module3_Lesson1_Intro_To_DataCollection.txt' },
-      { title: 'Identifying & defining behavior', file: '03Traning_Content/Module 3/Module3_Lesson2_Identifing_and_Defining_Behavior.txt' },
-      { title: 'Common methods of data collection', file: '03Traning_Content/Module 3/module3_lesson3_Common_Methods_Of_DataColections.txt' },
-      { title: 'Recording & maintaining data', file: '03Traning_Content/Module 3/Module3_lesson4_Recording_and_Maintaining_Data.txt' },
-      { title: 'Understanding & interpreting data', file: '03Traning_Content/Module 3/Module3_Lesson5_Understanding_Interpreting_Data.txt' },
-      { title: 'Introduction to graphing behavior data', file: '03Traning_Content/Module 3/Module3_Lesson6_Introduction_To_Graphing_BehaviorData.rtfd/TXT.txt' },
+      { title: 'Introduction to data collection', file: 'public/modules/03Traning_Content/Module 3/Module3_Lesson1_Intro_To_DataCollection.txt' },
+      { title: 'Identifying & defining behavior', file: 'public/modules/03Traning_Content/Module 3/Module3_Lesson2_Identifing_and_Defining_Behavior.txt' },
+      { title: 'Common methods of data collection', file: 'public/modules/03Traning_Content/Module 3/module3_lesson3_Common_Methods_Of_DataColections.txt' },
+      { title: 'Recording & maintaining data', file: 'public/modules/03Traning_Content/Module 3/Module3_lesson4_Recording_and_Maintaining_Data.txt' },
+      { title: 'Understanding & interpreting data', file: 'public/modules/03Traning_Content/Module 3/Module3_Lesson5_Understanding_Interpreting_Data.txt' },
+      { title: 'Introduction to graphing behavior data', file: 'public/modules/03Traning_Content/Module 3/Module3_Lesson6_Introduction_To_Graphing_BehaviorData.rtfd/TXT.txt' },
     ],
-    assessment: { title: 'Data collection & measurement', file: '04Assessments/Module3_DataCollection_and_Measurement_Assessments.txt' },
+    assessment: { title: 'Data collection & measurement', file: 'public/modules/04Assessments/Module3_DataCollection_and_Measurement_Assessments.txt' },
   },
   {
     id: '04', title: 'Skill Acquisition', subtitle: 'Build skills with care and intention', color: '#9a6686', tint: '#f2eaf0',
     lessons: [
-      { title: 'Introduction to skill acquisition', file: '03Traning_Content/Module4/Module4_Lesson1_Introduction_to_SkillAcquistion.txt' },
-      { title: 'Following skill acquisition plans', file: '03Traning_Content/Module4/Module4_Lesson2_Understanding_and_Following_SkillAcquisition.txt' },
-      { title: 'Prompting & prompt fading', file: '03Traning_Content/Module4/Modle4_Lesson3_Introcuction_to_Prompting_and_PromptFading.txt' },
-      { title: 'Understanding reinforcement', file: '03Traning_Content/Module4/Module4_Lesson4_Understanding_Reinforcement.txt' },
-      { title: 'Implementing teaching procedures', file: '03Traning_Content/Module4/Module4_Lesson5_Implement_teaching_Procedures.txt' },
-      { title: 'Following behavior intervention & support plans', file: '03Traning_Content/Module4/Module4_Lesson6_Following_BI_SP.txt' },
+      { title: 'Introduction to skill acquisition', file: 'public/modules/03Traning_Content/Module4/Module4_Lesson1_Introduction_to_SkillAcquistion.txt' },
+      { title: 'Following skill acquisition plans', file: 'public/modules/03Traning_Content/Module4/Module4_Lesson2_Understanding_and_Following_SkillAcquisition.txt' },
+      { title: 'Prompting & prompt fading', file: 'public/modules/03Traning_Content/Module4/Modle4_Lesson3_Introcuction_to_Prompting_and_PromptFading.txt' },
+      { title: 'Understanding reinforcement', file: 'public/modules/03Traning_Content/Module4/Module4_Lesson4_Understanding_Reinforcement.txt' },
+      { title: 'Implementing teaching procedures', file: 'public/modules/03Traning_Content/Module4/Module4_Lesson5_Implement_teaching_Procedures.txt' },
+      { title: 'Following behavior intervention & support plans', file: 'public/modules/03Traning_Content/Module4/Module4_Lesson6_Following_BI_SP.txt' },
     ],
-    assessment: { title: 'Implementing skill acquisition plans', file: '04Assessments/Module4_Implementing_Skill_Acquistion_Behavior_Plans.txt' },
+    assessment: { title: 'Implementing skill acquisition plans', file: 'public/modules/04Assessments/Module4_Implementing_Skill_Acquistion_Behavior_Plans.txt' },
   },
 ]
 
@@ -59,6 +59,7 @@ function TextDisclosure({ item, index, kind }: { item: Lesson; index: number; ki
   const [open, setOpen] = useState(false)
   const [content, setContent] = useState('')
   const [error, setError] = useState('')
+  const [imageUrl, setImageUrl] = useState('')
   async function toggle() {
     if (!open && !content) {
       try {
@@ -66,6 +67,12 @@ function TextDisclosure({ item, index, kind }: { item: Lesson; index: number; ki
         const response = await fetch(`/${encodedPath}`)
         if (!response.ok) throw new Error('This text file could not be loaded.')
         setContent(await response.text())
+
+        if (item.file.toLowerCase().includes('.rtfd/')) {
+          const folderPath = item.file.slice(0, item.file.lastIndexOf('/'))
+          const encodedFolder = folderPath.split('/').map(segment => encodeURIComponent(segment)).join('/')
+          setImageUrl(`/${encodedFolder}/Pasted%20Graphic.png`)
+        }
       } catch { setError('Could not load this file. Check that the portfolio folders are available to the app.') }
     }
     setOpen(!open)
@@ -76,7 +83,7 @@ function TextDisclosure({ item, index, kind }: { item: Lesson; index: number; ki
       <span className="disclosure-title">{item.title}</span>
       {open ? <ChevronDown size={17} className="chevron" /> : <ArrowRight size={16} className="chevron" />}
     </button>
-    {open && <div className="disclosure-content">{error ? <p className="error-text">{error}</p> : content ? <pre>{content}</pre> : <span className="loading">Opening lesson…</span>}</div>}
+    {open && <div className="disclosure-content">{error ? <p className="error-text">{error}</p> : content ? <><pre>{content}</pre>{imageUrl && <figure style={{ margin: '20px 0 0', textAlign: 'center' }}><img src={imageUrl} alt="Independent requests across five sessions line graph" style={{ display: 'block', maxWidth: '100%', height: 'auto', borderRadius: '4px' }} /></figure>}</> : <span className="loading">Opening lesson…</span>}</div>}
   </div>
 }
 
