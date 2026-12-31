@@ -11,7 +11,7 @@ const modules: Module[] = [
   {
     id: '01', title: 'Foundations of ABA', subtitle: 'The science, the language, the work', color: '#417765', tint: '#e8f0eb',
     lessons: [
-      { title: 'What is ABA?', file: 'public/modules/03Traning_Content/Module 1/Module1_Lesson1_WhatIsABA.txt' },
+      { title: 'What is ABA?', file: 'modules/03Traning_Content/Module 1/Module1_Lesson1_WhatIsABA.txt' },
       { title: 'Understanding behavior', file: 'public/modules/03Traning_Content/Module 1/Module1_Lesson2_Understanding Behavior.txt' },
       { title: 'Why ABA is used', file: 'public/modules/03Traning_Content/Module 1/Module1_Lesson3_Why ABA Is Used.txt' },
       { title: 'Participating in ABA services', file: 'public/modules/03Traning_Content/Module 1/Module1_Lesson4_How a BT_RBT Participates in ABA Services..txt' },
