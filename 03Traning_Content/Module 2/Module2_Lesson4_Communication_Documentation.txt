@@ -1,0 +1,153 @@
+Module 2: Understanding the BT/RBT Role
+Lesson 2.4: Professional Communication, Documentation, and Reporting Concerns
+Estimated time: 10–12 minutes
+Lesson Purpose
+This lesson introduces the importance of professional communication, accurate documentation, confidentiality, and appropriate reporting in ABA service delivery.
+Learning Objectives
+By the end of this lesson, learners will be able to:
+	1	Explain why professional communication is important in ABA services.
+	2	Identify the characteristics of accurate and objective documentation.
+	3	Recognize situations that should be communicated to a supervisor.
+	4	Understand the importance of client confidentiality.
+	5	Demonstrate appropriate communication in common workplace scenarios.
+
+1. Why Is Professional Communication Important?
+BTs and RBTs work with clients, supervisors, caregivers, and sometimes other professionals.
+Clear communication helps ensure that relevant information is shared appropriately and that services are delivered consistently.
+Professional communication should be:
+	•	Respectful.
+	•	Clear and factual.
+	•	Timely.
+	•	Relevant to the client's services.
+	•	Within the technician's professional role.
+	•	Consistent with confidentiality requirements.
+Communication should focus on information that is relevant to the client's care and service delivery.
+2. Communicating With Supervisors
+The supervisor provides clinical direction and guidance.
+BTs and RBTs should communicate with supervisors when:
+	•	A treatment procedure is unclear.
+	•	A client displays an unexpected behavior.
+	•	There is a significant change in the client's response.
+	•	A safety concern occurs.
+	•	Required materials or instructions are unavailable.
+	•	A caregiver raises concerns about the treatment plan.
+	•	The technician is asked to perform a task outside their training or competence.
+Example:
+During a session, a client who usually completes a particular activity independently requires additional support.
+An appropriate communication to the supervisor would be:
+"During today's session, the client required additional prompting to complete the scheduled activity. I followed the assigned procedure and recorded the responses. I wanted to share this observation with you."
+This message communicates what happened without making assumptions about the client's motivation.
+3. Communicating With Caregivers
+Caregivers are important members of the service team.
+BTs and RBTs should communicate with caregivers respectfully while maintaining appropriate professional boundaries.
+Appropriate communication may include:
+	•	Greeting caregivers professionally.
+	•	Sharing information that the technician is authorized to communicate.
+	•	Listening respectfully to caregiver concerns.
+	•	Providing factual information about session activities when permitted.
+	•	Referring clinical questions to the supervising professional.
+	•	Avoiding promises about treatment changes or outcomes.
+Example:
+A caregiver asks:
+"Why isn't my child learning this skill faster?"
+An appropriate response would be:
+"I understand your concern. I can share your question with the supervising BCBA so they can discuss your child's progress and treatment goals with you."
+The technician should not independently interpret clinical progress or make promises about outcomes.
+4. Accurate and Objective Documentation
+Documentation is an important part of ABA service delivery.
+BTs and RBTs must record information accurately and according to the treatment plan and employer requirements.
+Good documentation should be:
+	•	Objective.
+	•	Accurate.
+	•	Complete.
+	•	Timely.
+	•	Based on actual observations.
+	•	Consistent with the required recording procedures.
+Example 1: Subjective Documentation
+"The client was angry and uncooperative."
+This statement includes interpretations about the client's emotional state and intentions.
+Example 2: Objective Documentation
+"The client shouted, pushed the worksheet onto the floor, and walked approximately five feet away from the table."
+This statement describes observable actions.
+Only include details that were actually observed. Do not add estimated times, distances, or events that were not measured or verified.
+5. What Information Should Be Reported?
+A BT/RBT should communicate relevant information according to the treatment plan, supervision arrangements, and employer reporting procedures.
+Examples include:
+	•	Unexpected changes in client behavior.
+	•	Injuries or safety-related incidents.
+	•	Difficulties implementing assigned procedures.
+	•	Missing or unclear treatment instructions.
+	•	Caregiver concerns.
+	•	Changes in the client's participation.
+	•	Documentation or data collection issues.
+Reporting concerns promptly helps the appropriate professionals evaluate the situation and determine next steps.
+6. Understanding Client Confidentiality
+Client information must be protected.
+Confidential information may include:
+	•	Client names and personal details.
+	•	Medical or behavioral information.
+	•	Treatment plans.
+	•	Session notes.
+	•	Assessment results.
+	•	Photographs and videos.
+	•	Family information.
+BTs and RBTs should:
+	•	Share client information only with authorized individuals.
+	•	Follow employer confidentiality policies.
+	•	Use approved communication systems.
+	•	Avoid discussing clients in public places.
+	•	Keep records secure.
+	•	Never share identifiable client information on personal social media.
+Example:
+An RBT wants to discuss a challenging session with a friend who also works in healthcare.
+Even if the friend is a healthcare professional, the RBT must not disclose identifiable client information without proper authorization.
+Professional confidentiality applies regardless of the other person's occupation.
+7. Practical Scenario: Reporting a Concern
+Scenario:
+During a session, a client falls while walking between activities. The client gets up, but the RBT notices that the client is limping.
+What should the RBT do?
+A. Ignore the situation because the client got up independently.
+B. Continue the session without documenting anything.
+C. Follow applicable safety and incident-reporting procedures, communicate the concern promptly, and document factual observations.
+D. Independently diagnose the injury.
+Correct Answer: C
+Feedback:
+The RBT must prioritize client safety, follow applicable employer procedures, and report the concern promptly. The RBT should document observable facts and must not attempt to diagnose the injury.
+8. Knowledge Check
+Question 1:
+Which statement is an example of objective documentation?
+A. The client was frustrated.
+B. The client was being difficult.
+C. The client shouted and moved the materials away from the table.
+D. The client wanted attention.
+Correct Answer: C
+Question 2:
+A caregiver asks an RBT to explain why a treatment goal has not been achieved. What is the most appropriate response?
+A. Provide an independent clinical explanation.
+B. Promise that the goal will be achieved next week.
+C. Refer the clinical question to the supervising professional.
+D. Change the treatment goal.
+Correct Answer: C
+Question 3:
+Which action protects client confidentiality?
+A. Discussing client details with friends.
+B. Posting session experiences on social media.
+C. Sharing client information through approved channels with authorized individuals.
+D. Leaving session records in a public area.
+Correct Answer: C
+
+9. Lesson Summary
+By completing this lesson, learners should understand:
+	•	Professional communication supports effective teamwork.
+	•	Supervisors should be informed about relevant client observations and concerns.
+	•	Caregiver communication must remain respectful and within the technician's role.
+	•	Documentation must be factual, accurate, and objective.
+	•	Safety concerns and incidents must be reported according to applicable procedures.
+	•	Client information must remain confidential.
+
+References and Further Reading
+	1	Behavior Analyst Certification Board (BACB). RBT Ethics Code (2.0). https://www.bacb.com/wp-content/uploads/2022/01/RBT-Ethics-Code-240830-a.pdf
+	2	Behavior Analyst Certification Board (BACB). Registered Behavior Technician Handbook. https://www.bacb.com/RBT-Handbook/
+	3	Behavior Analyst Certification Board (BACB). RBT Test Content Outline. https://www.bacb.com/rbt/
+Scope Note: This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.
+End of Lesson 2.4

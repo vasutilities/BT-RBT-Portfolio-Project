@@ -1,0 +1,114 @@
+Lesson 3.4: Recording and Maintaining Accurate Data
+Lesson Purpose
+This lesson introduces the importance of recording and maintaining accurate behavioral data during ABA sessions. Learners will understand how to document observations objectively, avoid common data collection errors, and follow established procedures for recording information.
+Learning Objectives
+By the end of this lesson, learners will be able to:
+	1	Explain why accurate data recording is important in ABA.
+	2	Identify the characteristics of objective and accurate data.
+	3	Recognize common data collection errors.
+	4	Describe appropriate practices for recording and maintaining session data.
+	5	Understand the importance of reporting missing or incorrect data to a supervisor.
+1. Why Is Accurate Data Recording Important?
+Data collected during ABA sessions helps the treatment team understand a client's behavior and evaluate progress toward treatment goals.
+Accurate data allows the supervising BCBA to:
+	•	Monitor changes in target behaviors.
+	•	Evaluate progress toward treatment goals.
+	•	Review whether interventions are producing the intended outcomes.
+	•	Identify patterns across sessions.
+	•	Make informed decisions about treatment plans.
+When data is inaccurate or incomplete, the treatment team may misunderstand a client's progress or make decisions based on incorrect information.
+2. Characteristics of Accurate Data
+Accurate data should be:
+Objective
+Record what was directly observed rather than personal opinions or assumptions.
+Example:
+Incorrect: "The client was frustrated."
+Correct: "The client pushed the worksheet away and said, 'No.'"
+Complete
+Record all required information according to the session documentation procedures.
+Consistent
+Use the same definitions and measurement procedures established by the supervising BCBA.
+Timely
+Record information as close to the observation as possible, following the organization's documentation procedures.
+Honest
+Never change, estimate, or invent data to make a session appear more successful.
+3. Common Data Collection Errors
+BTs and RBTs should be aware of common errors that can affect data accuracy.
+A. Recording From Memory
+Waiting until the end of a session to record information may result in forgotten or inaccurate details.
+B. Inconsistent Definitions
+Recording a behavior differently from one session to another can make comparisons unreliable.
+C. Missing Data
+Leaving required fields blank without explaining or reporting the issue can create gaps in the client's records.
+D. Double Counting
+Recording the same behavior more than once when it represents a single occurrence can result in inaccurate frequency data.
+E. Subjective Documentation
+Including personal opinions or assumptions instead of observable information can reduce the reliability of session records.
+F. Changing Data to Show Progress
+Never alter recorded data to make the client's progress appear better or worse.
+4. Recording Data During a Session
+BTs and RBTs should follow the data collection procedures established by their supervising BCBA.
+Good practices include:
+	•	Review the target behavior definitions before beginning the session.
+	•	Understand which measurement method is required.
+	•	Use the approved data collection system or recording form.
+	•	Record observations according to the established procedures.
+	•	Check entries for accuracy and completeness.
+	•	Communicate any difficulties with data collection to the supervisor.
+5. What to Do When Data Is Missing or Incorrect
+Sometimes a BT/RBT may experience situations where data cannot be recorded accurately.
+Examples include:
+	•	A technical issue with the data collection application.
+	•	An interruption during a session.
+	•	Uncertainty about whether a behavior meets its operational definition.
+	•	Accidentally entering incorrect information.
+	•	Missing an observation while assisting with another assigned responsibility.
+In these situations, the BT/RBT should:
+	1	Follow the organization's documentation correction procedures.
+	2	Inform the supervising BCBA or designated supervisor.
+	3	Clearly communicate what information is missing or incorrect.
+	4	Avoid guessing or filling in information that was not observed.
+	5	Never delete or modify records in a way that conceals the original error.
+6. Maintaining Confidentiality and Data Security
+Client data contains confidential information and must be handled appropriately.
+BTs and RBTs should:
+	•	Use only approved systems for storing and recording client information.
+	•	Protect login credentials.
+	•	Avoid discussing identifiable client information in public places.
+	•	Never share client records through personal email or unauthorized applications.
+	•	Follow employer policies regarding access, storage, and communication of client information.
+	•	Avoid taking photographs or screenshots of client information unless specifically authorized through approved procedures.
+Client confidentiality is an important professional responsibility.
+7. The Role of the BT/RBT in Data Integrity
+BTs and RBTs are responsible for collecting and recording data according to the treatment plan and supervisory instructions.
+They are not responsible for independently interpreting data to make clinical decisions or changing treatment procedures.
+When questions or concerns arise, they should communicate with their supervising BCBA.
+Accurate documentation supports effective supervision, ethical practice, and continuity of care.
+Knowledge Check
+Question 1: Which of the following is an example of objective documentation?
+A. The client was upset and did not want to work.
+B. The client pushed the worksheet away and said, "No."
+C. The client was being difficult.
+D. The client was trying to avoid the task.
+Correct Answer: B. The client pushed the worksheet away and said, "No."
+Question 2: What should a BT/RBT do if they are unsure whether an observed action meets the operational definition of a target behavior?
+A. Make their own decision and change the definition.
+B. Ignore the behavior.
+C. Ask the supervising BCBA for clarification.
+D. Record the behavior as an occurrence every time.
+Correct Answer: C. Ask the supervising BCBA for clarification.
+Question 3: What should a BT/RBT do if a technical issue prevents data from being recorded?
+A. Estimate the missing data later.
+B. Leave the issue unreported.
+C. Inform the supervisor and follow documentation procedures.
+D. Enter random values to complete the form.
+Correct Answer: C. Inform the supervisor and follow documentation procedures.
+Question 4: Why should data be recorded as close to the observation as possible?
+A. To make the session appear more productive.
+B. To reduce the possibility of forgetting or inaccurately recalling information.
+C. To avoid communicating with the supervisor.
+D. To reduce the number of required observations.
+Correct Answer: B. To reduce the possibility of forgetting or inaccurately recalling information.
+Scope Note
+This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.
+

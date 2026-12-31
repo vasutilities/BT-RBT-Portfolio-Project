@@ -1,0 +1,149 @@
+Module 3: Behavior Data Collection and Documentation
+Lesson 3.2: Identifying and Defining Behavior
+Estimated time: 10–15 minutes
+Lesson Purpose
+This lesson introduces learners to identifying and defining behavior in observable and measurable terms.
+Learners will understand the difference between subjective descriptions and objective behavioral descriptions. They will also learn the importance of operational definitions when collecting consistent and reliable behavioral data.
+Learning Objectives
+By the end of this lesson, learners will be able to:
+	1	Explain what observable behavior means.
+	2	Describe the characteristics of measurable behavior.
+	3	Differentiate between subjective and objective behavioral descriptions.
+	4	Explain what an operational definition is.
+	5	Identify the important components of an effective operational definition.
+	6	Recognize why clear behavioral definitions are important for consistent data collection.
+
+1. What Is Observable Behavior?
+In ABA, behavior refers to an individual's actions that can be observed and measured.
+An observable behavior is something that can be directly seen or heard by another person.
+Examples include:
+	•	Hitting a table with an open hand.
+	•	Saying "help."
+	•	Walking away from a designated area.
+	•	Throwing an object.
+	•	Raising a hand.
+	•	Completing a matching activity.
+	•	Crying.
+When observing behavior, technicians should focus on what the individual actually does rather than making assumptions about thoughts, feelings, or intentions.
+Example:
+A client is sitting at a table and suddenly pushes the activity materials onto the floor.
+Observable description:
+"The client pushed three activity cards off the table."
+Subjective interpretation:
+"The client became frustrated because the activity was too difficult."
+The first statement describes an observable action. The second makes an assumption about the client's emotional state and the reason for the behavior.
+2. What Makes Behavior Measurable?
+For behavior to be measured consistently, it must be described clearly enough that different observers can identify when it occurs.
+A measurable description should include information that can be observed and recorded.
+Consider the following examples:
+Vague description
+Observable description
+The client was aggressive.
+The client hit the table with an open hand.
+The client was disruptive.
+The client shouted during the group activity.
+The client was not listening.
+The client did not begin the instructed task within the specified observation period.
+The client was running away.
+The client moved beyond the designated classroom boundary without permission.
+The observable descriptions provide more specific information that can be used for measurement.
+3. What Is an Operational Definition?
+An operational definition is a clear and specific description of a behavior that explains exactly what actions are included when identifying and measuring that behavior.
+It helps different observers recognize and record the same behavior consistently.
+An effective operational definition should:
+	•	Describe observable actions.
+	•	Use clear and specific language.
+	•	Avoid assumptions about feelings or intentions.
+	•	Explain what counts as an occurrence of the behavior.
+	•	Include relevant boundaries or examples when needed.
+Example:
+Vague definition:
+"The client engages in aggression."
+Operational definition:
+"Any instance in which the client makes physical contact with another person using an open hand or closed fist, including hitting or slapping."
+This definition provides specific information about what actions are included.
+The technician should always follow the operational definitions provided by the supervising behavior analyst rather than independently creating or changing definitions used in the client's treatment plan.
+4. Identifying Examples and Non-Examples
+Operational definitions may include examples and non-examples to clarify which actions should be counted.
+Example operational definition:
+Behavior: Throwing objects.
+Definition:
+"Any instance in which the client releases an object from their hand and the object travels through the air before landing on a surface or the floor."
+Examples:
+	•	Throwing a toy across the room.
+	•	Tossing a pencil onto the floor.
+	•	Throwing a block toward a wall.
+Non-examples:
+	•	Accidentally dropping a pencil.
+	•	Placing a toy on the floor.
+	•	Rolling a ball along the floor.
+Examples and non-examples help observers distinguish the target behavior from other actions.
+5. Why Are Operational Definitions Important?
+Clear operational definitions support accurate and consistent data collection.
+They help:
+	•	Different observers identify the same target behavior.
+	•	Reduce confusion during data collection.
+	•	Improve consistency in behavioral measurement.
+	•	Support accurate communication between team members.
+	•	Help supervisors interpret recorded information.
+Without clear definitions, two technicians may interpret and record the same situation differently.
+Practical example:
+Two technicians observe a client making contact with classroom materials.
+One technician records the event as throwing objects, while another records it as dropping objects.
+A clear operational definition helps determine which actions should be recorded under the assigned target behavior.
+6. Practical Scenario: Identifying Observable Behavior
+Scenario:
+During a classroom activity, a BT gives a client an instruction to put away the toys.
+The client pushes two toys onto the floor, walks away from the table, and begins looking at another activity.
+Which statement provides the most objective description?
+A. The client was angry and refused to cooperate.
+B. The client was trying to avoid cleaning up.
+C. The client pushed two toys onto the floor, walked away from the table, and looked at another activity.
+D. The client was being difficult.
+Correct Answer: C
+Feedback:
+The correct response describes actions that can be directly observed. It does not assume the client's emotions, motivation, or intentions.
+7. Knowledge Check
+Question 1:
+Which of the following is an example of observable behavior?
+A. The client was frustrated.
+B. The client wanted attention.
+C. The client shouted "No" after receiving an instruction.
+D. The client was unhappy with the activity.
+Correct Answer: C
+Question 2:
+What is an operational definition?
+A. A general description of a client's personality.
+B. A clear description of a behavior that explains what actions are included when identifying and measuring it.
+C. A technician's opinion about why a behavior occurs.
+D. A description of the client's emotional state.
+Correct Answer: B
+Question 3:
+Why are examples and non-examples useful when defining behavior?
+A. They allow technicians to change treatment procedures.
+B. They help observers distinguish target behavior from other actions.
+C. They eliminate the need for supervision.
+D. They help technicians predict what a client will do.
+Correct Answer: B
+Question 4:
+An RBT notices that the operational definition in the treatment documentation does not clearly explain whether accidental dropping of an object should be counted. What should the RBT do?
+A. Create a new definition independently.
+B. Record every dropped object as throwing.
+C. Seek clarification from the supervisor.
+D. Stop collecting all session data.
+Correct Answer: C
+
+8. Lesson Summary
+By completing this lesson, learners should understand:
+	•	Observable behavior refers to actions that can be directly seen or heard.
+	•	Measurable behavior must be described clearly enough to be identified and recorded.
+	•	Subjective descriptions contain interpretations or assumptions.
+	•	Operational definitions describe exactly what actions are included when identifying and measuring a behavior.
+	•	Examples and non-examples help clarify behavioral definitions.
+	•	BTs and RBTs must follow the definitions established in the treatment plan and seek clarification when needed.
+
+References and Further Reading
+	1	Behavior Analyst Certification Board (BACB). RBT Test Content Outline. https://www.bacb.com/rbt/
+	2	Cooper, J. O., Heron, T. E., & Heward, W. L. Applied Behavior Analysis. Pearson.
+Scope Note: This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.
+End of Lesson 3.2

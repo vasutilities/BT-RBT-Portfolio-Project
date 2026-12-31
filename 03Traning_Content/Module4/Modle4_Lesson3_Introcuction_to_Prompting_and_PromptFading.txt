@@ -1,0 +1,102 @@
+Lesson 4.3: Introduction to Prompting and Prompt Fading
+Lesson Purpose
+This lesson introduces prompting and prompt fading as teaching procedures used in ABA. Learners will understand why prompts are provided, recognize common types of prompts, and learn why prompts must be used and faded according to supervisor-designed teaching programs.
+Learning Objectives
+By the end of this lesson, learners should be able to:
+	1	Define prompting in ABA.
+	2	Identify common types of prompts.
+	3	Explain the purpose of prompting during skill acquisition.
+	4	Define prompt fading.
+	5	Recognize the importance of following approved prompting procedures.
+1. What Is Prompting?
+Prompting is the use of additional assistance or guidance to help an individual perform a targeted skill or response.
+Prompts are used when an individual may need support to respond correctly during a teaching opportunity.
+The type and amount of assistance depend on the learner's needs and the teaching program developed by the supervising professional.
+Example:
+A learner is learning to identify the letter A.
+The BT/RBT presents several letters and asks, "Can you point to A?"
+If the learner does not respond independently, the BT/RBT may provide the prompt specified in the teaching program.
+2. Common Types of Prompts
+Prompts can involve different forms of assistance.
+Verbal Prompt
+Providing spoken assistance to guide a response.
+Example: The BT/RBT says, "Say hello," when teaching a greeting.
+Gestural Prompt
+Using a movement or gesture to indicate the expected response.
+Example: The BT/RBT points toward the correct item.
+Model Prompt
+Demonstrating the expected response for the learner to imitate.
+Example: The BT/RBT demonstrates how to wave when teaching a greeting.
+Visual Prompt
+Providing a visual cue or representation to support a response.
+Example: Showing a picture of handwashing steps.
+Positional Prompt
+Arranging materials so the correct response is easier to identify.
+Example: Placing the target item closer to the learner than the other choices, when specified in the program.
+Physical Prompt
+Providing physical assistance to help the learner complete a response.
+Physical prompting must follow the approved teaching procedure, applicable consent and safety requirements, and supervisor direction. The learner's dignity and assent must be respected.
+3. Why Are Prompts Used?
+Prompts can help learners:
+	•	Understand what response is expected.
+	•	Practice unfamiliar skills.
+	•	Complete learning tasks with appropriate assistance.
+	•	Contact reinforcement for correct responses.
+	•	Develop new skills through structured teaching.
+Prompts should be used according to the individualized teaching program rather than selected randomly by the BT/RBT.
+4. What Is Prompt Fading?
+Prompt fading is the systematic reduction of assistance as a learner develops the ability to perform a skill more independently.
+The purpose is to help the learner move from prompted responses toward independent responses.
+Example:
+A learner is learning to identify a picture of a dog.
+	•	Initially, the learner receives the specified pointing prompt.
+	•	As the learner becomes more successful, the supervisor-directed procedure reduces the assistance.
+	•	Eventually, the learner identifies the picture independently.
+Prompt fading must follow the procedure established by the supervising professional.
+5. Understanding Prompt Dependence
+Prompt dependence occurs when a learner relies on prompts to perform a skill rather than responding independently.
+For example, a learner may wait for the BT/RBT to point toward the correct answer before selecting it, even when the learner may be capable of responding without that assistance.
+Appropriate prompting and fading procedures help support the development of independent responding.
+BTs/RBTs should record prompted and independent responses according to the program's data collection instructions.
+6. The BT/RBT's Responsibilities
+When implementing prompting procedures, the BT/RBT should:
+	•	Review the approved prompting procedure.
+	•	Identify the type of prompt specified in the program.
+	•	Provide prompts as directed.
+	•	Follow the established prompt-fading procedure.
+	•	Record prompted and independent responses accurately.
+	•	Avoid providing unnecessary assistance.
+	•	Respect the learner's dignity and assent.
+	•	Communicate concerns or questions to the supervisor.
+BTs/RBTs should not independently change the prompt hierarchy, introduce new prompting procedures, or decide when prompts should be faded.
+7. Knowledge Check
+Question 1: What is the primary purpose of prompting?
+A. To prevent learners from responding independently.
+B. To provide assistance that supports the expected response.
+C. To replace the teaching program.
+D. To eliminate the need for data collection.
+Correct answer: B.
+Question 2: A BT/RBT points toward the correct item to help a learner respond. What type of prompt is being used?
+A. Verbal prompt.
+B. Gestural prompt.
+C. Model prompt.
+D. Visual prompt.
+Correct answer: B.
+Question 3: What is the purpose of prompt fading?
+A. To increase assistance indefinitely.
+B. To reduce assistance systematically as independence develops.
+C. To stop teaching the skill.
+D. To eliminate reinforcement.
+Correct answer: B.
+Question 4: A BT/RBT believes a learner no longer needs a particular prompt. What should the BT/RBT do?
+A. Stop using the prompt immediately.
+B. Create a different prompt hierarchy.
+C. Follow the existing program and consult the supervisor about the observation.
+D. Stop recording prompted responses.
+Correct answer: C.
+Lesson Summary
+Prompting provides assistance to help learners perform targeted skills. Common prompts include verbal, gestural, model, visual, positional, and physical prompts.
+Prompt fading involves systematically reducing assistance to support independent responding.
+BTs/RBTs are responsible for following approved prompting procedures, accurately recording responses, respecting learner dignity and assent, and communicating with supervisors about concerns.
+Scope Note
+This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.

@@ -1,0 +1,28 @@
+.quiz{padding:4px 0 16px}
+.quiz-instructions{font-size:11px;line-height:1.65;color:#777a72;margin:12px 0 17px}
+.quiz-question{border:0;border-top:1px solid color-mix(in srgb,var(--accent) 17%,transparent);padding:13px 0 14px;margin:0;min-width:0}
+.quiz-question legend{width:100%;font-size:11px;line-height:1.6;color:#41463e;padding:0 0 8px}
+.quiz-question legend>span{display:block;font-size:9px;color:var(--accent);font-weight:700;letter-spacing:.4px;margin-bottom:3px}
+.quiz-options{display:grid;gap:5px}
+.quiz-option{display:flex;align-items:flex-start;gap:9px;padding:8px 9px;border:1px solid transparent;border-radius:3px;background:rgba(255,255,255,.48);font-size:10px;line-height:1.55;color:#64675f;cursor:pointer;transition:background .15s,border-color .15s}
+.quiz-option:hover,.quiz-option.selected{background:rgba(255,255,255,.86);border-color:color-mix(in srgb,var(--accent) 28%,transparent)}
+.quiz-option input{accent-color:var(--accent);margin:2px 0 0}
+.option-letter{font-size:9px;font-weight:700;color:var(--accent);min-width:12px}
+.quiz-option.correct{background:#e5efe7;border-color:#a9c3ae;color:#385342}
+.quiz-option.incorrect{background:#f5e8e4;border-color:#d8b5aa;color:#75483d}
+.answer-label{margin-left:auto;white-space:nowrap;color:var(--accent);font-size:9px;font-weight:700}
+.quiz-result{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:13px 0;padding:12px 14px;background:rgba(255,255,255,.7);border-left:2px solid var(--accent);color:#4b554c;font-size:11px}
+.quiz-result strong{font:700 13px 'Manrope',sans-serif;color:var(--accent)}
+.quiz-result span{font-size:10px;color:#777a72}
+.quiz-validation{color:#a34d3e;font-size:10px}
+.quiz-actions{display:flex;justify-content:flex-end;padding-top:11px}
+.quiz-submit{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:3px;background:var(--accent);color:white;padding:10px 13px;font:600 10px 'DM Sans',sans-serif;cursor:pointer}
+.quiz-submit:hover{filter:brightness(1.08)}
+.assessment-wrap{margin-top:18px;padding:0 14px;background:var(--tint);border-radius:3px}
+.assessment-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0;border:0;background:transparent;text-align:left;cursor:pointer;color:#41463e}
+.assessment-heading{display:flex;flex-direction:column;gap:4px}
+.assessment-kicker{display:flex;align-items:center;gap:6px;color:var(--accent);font-size:8px;font-weight:700;letter-spacing:1.15px}
+.assessment-title{font:600 11px 'Manrope',sans-serif}
+.assessment-toggle{display:flex;align-items:center;gap:7px;white-space:nowrap;color:var(--accent);font-size:10px;font-weight:600}
+.assessment-panel{padding:0 0 2px;border-top:1px solid color-mix(in srgb,var(--accent) 18%,transparent)}
+@media(max-width:520px){.assessment-trigger{align-items:flex-start}.assessment-toggle{font-size:9px}.answer-label{display:none}}

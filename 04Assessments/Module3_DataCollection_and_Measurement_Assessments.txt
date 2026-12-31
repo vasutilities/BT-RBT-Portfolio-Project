@@ -1,0 +1,207 @@
+Module 3 Assessment: Data Collection and Measurement in ABA
+Assessment Instructions
+This assessment evaluates your understanding of the basic principles of data collection and measurement in Applied Behavior Analysis (ABA).
+	•	Total questions: 15
+	•	Question format: Multiple choice
+	•	Suggested passing score: 80% (12 out of 15 correct)
+	•	Select the one best answer for each question.
+
+Section 1: Introduction to Data Collection
+Question 1
+Why is data collection important in ABA?
+A. It allows staff to make decisions based on personal opinions.
+B. It provides measurable information about behavior and progress.
+C. It eliminates the need for supervision.
+D. It allows BTs/RBTs to independently change treatment plans.
+Question 2
+A BT/RBT records that a learner independently requested a break four times during a session.
+What type of information is this?
+A. Objective behavioral data.
+B. A personal opinion.
+C. An assumption about motivation.
+D. A clinical diagnosis.
+
+Section 2: Identifying and Defining Behavior
+Question 3
+Which statement is an example of an objective behavioral description?
+A. The learner was frustrated.
+B. The learner was being difficult.
+C. The learner threw three blocks onto the floor.
+D. The learner did not want to participate.
+Question 4
+Why should behaviors be defined clearly and objectively?
+A. To allow staff to interpret behavior differently.
+B. To ensure different observers can identify and record the behavior consistently.
+C. To avoid collecting data.
+D. To replace supervisor instructions.
+
+Section 3: Common Methods of Data Collection
+Question 5
+A BT/RBT records the number of times a learner independently raises their hand during a classroom activity.
+Which measurement method is being used?
+A. Duration.
+B. Latency.
+C. Frequency.
+D. Whole-interval recording.
+Question 6
+A BT/RBT measures how long a learner engages in a specific activity, from the beginning until the activity ends.
+Which measurement method is being used?
+A. Frequency.
+B. Duration.
+C. Latency.
+D. Partial-interval recording.
+Question 7
+A BT/RBT records whether a behavior occurred at any point during each designated observation interval.
+Which measurement method is being used?
+A. Partial-interval recording.
+B. Whole-interval recording.
+C. Frequency recording.
+D. Duration recording.
+
+Section 4: Recording and Maintaining Accurate Data
+Question 8
+A BT/RBT forgets to record a response during a session and later tries to estimate the number from memory.
+What is the most appropriate practice?
+A. Estimate the missing value.
+B. Enter an average based on previous sessions.
+C. Follow the organization's documentation and correction procedures and notify the supervisor.
+D. Copy the previous session's data.
+Question 9
+Which documentation statement is most appropriate?
+A. The learner was very angry.
+B. The learner was intentionally avoiding work.
+C. The learner pushed the worksheet away and left the table.
+D. The learner had a bad attitude.
+Question 10
+A BT/RBT notices that a data entry contains an incorrect value.
+What should the BT/RBT do?
+A. Delete the entire session record.
+B. Correct it independently without following procedures.
+C. Follow the approved correction procedure and notify the supervisor as required.
+D. Ignore the error.
+
+Section 5: Understanding and Interpreting Data
+Question 11
+A learner's independent responses across five sessions were:
+Session
+Responses
+1
+2
+2
+3
+3
+4
+4
+5
+5
+6
+What pattern does the data show?
+A. Decreasing.
+B. Increasing.
+C. Stable.
+D. No measurable pattern.
+Question 12
+A learner's recorded behavior occurred 6, 6, 6, 6, and 6 times across five sessions.
+How should this pattern be described?
+A. Increasing.
+B. Decreasing.
+C. Stable.
+D. Highly variable.
+Question 13
+A BT/RBT notices that a target behavior has increased over several sessions.
+What is the most appropriate response?
+A. Independently change the intervention.
+B. Stop collecting data.
+C. Report the observed pattern to the supervisor and continue following the approved plan.
+D. Assume the intervention is ineffective.
+
+Section 6: Introduction to Graphing Behavioral Data
+Question 14
+What is the primary purpose of a graph in ABA?
+A. To replace direct observation.
+B. To visually display behavioral data and help identify patterns over time.
+C. To allow BTs/RBTs to diagnose behavioral conditions.
+D. To eliminate the need for accurate documentation.
+Question 15
+A graph shows that independent requests increased across several sessions.
+Which statement is the most objective interpretation?
+A. The intervention definitely caused the improvement.
+B. The learner is now fully independent.
+C. The number of recorded independent requests increased across the sessions shown.
+D. The learner no longer needs support.
+
+Answer Key and Explanations
+Instructor reference: Keep this section separate from the learner-facing assessment if you want learners to complete the assessment without seeing the answers.
+Question
+Correct Answer
+Explanation
+1
+B
+Data collection provides measurable information that supports monitoring and evaluation.
+2
+A
+The number of independently recorded requests is observable and measurable information.
+3
+C
+It describes a specific observable action without assuming emotions or intentions.
+4
+B
+Clear definitions promote consistent measurement across observers.
+5
+C
+Frequency measures the number of times a behavior occurs.
+6
+B
+Duration measures how long a behavior or activity lasts.
+7
+A
+Partial-interval recording marks whether behavior occurred at any point during an interval.
+8
+C
+Missing information should not be estimated. Follow approved procedures and report the issue.
+9
+C
+The statement describes observable actions without subjective interpretation.
+10
+C
+Data corrections must follow approved documentation procedures.
+11
+B
+The recorded responses increase from 2 to 6.
+12
+C
+The recorded value remains unchanged across sessions.
+13
+C
+BTs/RBTs report patterns to supervisors and follow the approved treatment plan.
+14
+B
+Graphs visually represent data and help identify patterns over time.
+15
+C
+This statement describes the recorded data without claiming a cause or clinical outcome.
+
+Assessment Scoring
+	•	15 correct: 100%
+	•	14 correct: 93%
+	•	13 correct: 87%
+	•	12 correct: 80% — Suggested passing score
+	•	11 or fewer correct: Below suggested passing score
+Remediation Guidance
+Learners scoring below 80% should review the lessons associated with the questions they missed and complete the corresponding lesson activities before attempting the assessment again.
+Suggested review areas:
+	•	Questions 1–2: Lesson 3.1
+	•	Questions 3–4: Lesson 3.2
+	•	Questions 5–7: Lesson 3.3
+	•	Questions 8–10: Lesson 3.4
+	•	Questions 11–13: Lesson 3.5
+	•	Questions 14–15: Lesson 3.6
+Module Completion Criteria
+Learners should demonstrate an introductory understanding of:
+	•	Why data collection is important in ABA.
+	•	How to identify and describe observable behavior.
+	•	Common measurement methods.
+	•	Accurate and objective documentation.
+	•	Basic data patterns and interpretation.
+	•	The purpose and components of behavioral graphs.
+Scope Note: This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.

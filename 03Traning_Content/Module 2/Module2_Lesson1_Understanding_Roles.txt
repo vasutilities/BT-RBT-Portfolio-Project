@@ -1,0 +1,89 @@
+Module 2: Understanding the BT/RBT Role
+Lesson 2.1: Understanding the Roles of the BT, RBT, and BCBA
+Estimated time: 7 minutes
+Lesson Purpose
+This lesson introduces the different professional roles within an ABA service team. Learners will understand the responsibilities of Behavior Technicians (BTs), Registered Behavior Technicians (RBTs), and Board Certified Behavior Analysts (BCBAs).
+Learning Objectives
+By the end of this lesson, learners will be able to:
+	1	Identify the basic roles of a BT, RBT, and BCBA.
+	2	Explain the difference between a BT and an RBT.
+	3	Describe how these professionals work together to support clients.
+	4	Recognize why supervision and professional boundaries are important.
+1. What Is a Behavior Technician (BT)?
+A Behavior Technician is a professional who provides direct support to individuals receiving ABA services.
+BT responsibilities may include:
+	•	Working directly with clients during scheduled sessions.
+	•	Supporting the development of communication and daily living skills.
+	•	Implementing assigned teaching procedures.
+	•	Collecting and recording data as required.
+	•	Communicating observations and concerns to the supervisor.
+	•	Following workplace policies and professional expectations.
+The title and requirements for a BT position may vary between employers. A BT job title does not automatically mean the individual holds an RBT certification.
+2. What Is a Registered Behavior Technician (RBT)?
+A Registered Behavior Technician (RBT) is a paraprofessional who has obtained certification through the Behavior Analyst Certification Board (BACB).
+RBTs provide behavior-analytic services under the direction and supervision of qualified professionals.
+Their responsibilities may include:
+	•	Implementing behavior-analytic services as directed.
+	•	Following individualized treatment plans.
+	•	Collecting and recording behavioral data.
+	•	Communicating relevant information to supervisors.
+	•	Protecting client confidentiality.
+	•	Maintaining professional and ethical conduct.
+An RBT does not independently assess clients, design treatment plans, or make clinical decisions outside the RBT's authorized role.
+3. What Is a Board Certified Behavior Analyst (BCBA)?
+A Board Certified Behavior Analyst (BCBA) is a professional with graduate-level certification in behavior analysis.
+BCBAs are responsible for clinical activities such as:
+	•	Assessing client needs within their professional scope.
+	•	Developing and overseeing individualized treatment plans.
+	•	Establishing meaningful treatment goals.
+	•	Selecting appropriate behavior-analytic procedures.
+	•	Monitoring client progress.
+	•	Providing supervision and guidance to behavior technicians.
+	•	Evaluating whether interventions are effective and appropriate.
+The BCBA provides clinical direction and helps ensure that services are individualized and based on client needs.
+4. Understanding How the Roles Work Together
+ABA services often involve collaboration among several people.
+Example:
+A child is receiving ABA services to develop communication skills.
+The BCBA:
+	•	Assesses the child's needs.
+	•	Develops the individualized communication goal.
+	•	Establishes the teaching procedures.
+	•	Reviews progress and provides supervision.
+The BT/RBT:
+	•	Implements the assigned teaching procedures.
+	•	Provides opportunities for the child to practice communication.
+	•	Collects the required data.
+	•	Reports observations and concerns to the supervisor.
+The caregiver:
+	•	Shares relevant information about the child's needs and daily routines.
+	•	Communicates concerns and priorities.
+	•	Participates in the service process as appropriate.
+Each person contributes to supporting the client's development while working within their professional responsibilities.
+5. Why Are Professional Roles Important?
+Understanding professional roles helps prevent confusion and ensures that services are provided appropriately.
+A BT or RBT should not independently:
+	•	Create or change clinical treatment goals.
+	•	Diagnose a client.
+	•	Introduce unapproved intervention procedures.
+	•	Make clinical decisions beyond their training and authorization.
+	•	Provide services outside their competence without appropriate guidance.
+When a technician is unsure about a procedure or receives a request that falls outside their role, they should seek supervisor guidance.
+6. Knowledge Check
+Scenario:
+An RBT is working with a client on a communication goal. The caregiver asks the RBT to change the teaching procedure because the caregiver believes another method would work better.
+What is the most appropriate response?
+A. Change the procedure immediately to satisfy the caregiver.
+B. Explain that treatment procedures are overseen by the supervising BCBA and communicate the caregiver's request to the supervisor.
+C. Ask another RBT to approve the change.
+D. Stop working on the communication goal permanently.
+Correct Answer: B
+Feedback: RBTs implement assigned procedures and do not independently change clinical treatment plans. Caregiver feedback should be communicated to the supervising professional for appropriate review.
+Lesson Summary
+	•	BTs provide direct support and implement assigned procedures.
+	•	RBTs are certified paraprofessionals who provide behavior-analytic services under supervision.
+	•	BCBAs oversee clinical assessment, treatment planning, and supervision.
+	•	Caregivers contribute important information and participate in the service process.
+	•	Each professional must understand and respect their responsibilities and professional boundaries.
+End of Lesson 2.1
+Scope Note: This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.

@@ -1,0 +1,96 @@
+Module 4: Implementing Skill Acquisition and Behavior Plans
+Lesson 4.1: Introduction to Skill Acquisition
+Lesson Purpose
+This lesson introduces the concept of skill acquisition in Applied Behavior Analysis (ABA). Learners will understand why skill acquisition programs are used, what skills may be taught, and the role of a BT/RBT in implementing supervisor-designed teaching programs.
+Learning Objectives
+By the end of this lesson, learners should be able to:
+	1	Define skill acquisition in ABA.
+	2	Identify common examples of skills taught through ABA programs.
+	3	Explain the purpose of skill acquisition programs.
+	4	Describe the responsibilities of a BT/RBT when implementing a teaching program.
+1. What Is Skill Acquisition?
+Skill acquisition refers to the process of teaching an individual new skills or developing existing skills through structured instruction and practice.
+In ABA, skill acquisition programs are designed to help individuals develop abilities that support communication, learning, independence, and participation in everyday activities.
+Skills are selected based on the individual's needs and established goals.
+2. Examples of Skills Taught in ABA
+Skill acquisition programs may focus on several areas.
+Communication Skills
+	•	Requesting preferred items or activities.
+	•	Asking for help.
+	•	Responding to questions.
+	•	Communicating needs appropriately.
+Daily Living Skills
+	•	Brushing teeth.
+	•	Washing hands.
+	•	Getting dressed.
+	•	Preparing simple meals.
+Social Skills
+	•	Taking turns.
+	•	Greeting others.
+	•	Participating in group activities.
+	•	Sharing materials.
+Academic and Learning Skills
+	•	Identifying letters and numbers.
+	•	Following instructions.
+	•	Matching objects.
+	•	Completing learning tasks.
+Play and Leisure Skills
+	•	Playing with toys appropriately.
+	•	Participating in games.
+	•	Engaging in independent play.
+	•	Following simple game rules.
+3. What Is a Skill Acquisition Program?
+A skill acquisition program is a structured teaching plan developed by a qualified supervisor to address a specific learning goal.
+The program typically identifies:
+	•	The skill being taught.
+	•	The learning objective.
+	•	The teaching instructions or cues.
+	•	The materials required.
+	•	The prompting procedures.
+	•	The reinforcement procedures.
+	•	The data collection method.
+	•	The criteria for determining progress or mastery.
+BTs/RBTs are responsible for following the program as written and receiving clarification or guidance from their supervisor when needed.
+4. Understanding Teaching Opportunities
+A teaching opportunity occurs when an individual has a chance to practice a targeted skill.
+For example:
+A learner is working on independently requesting help.
+During an activity, the learner encounters a task they cannot complete independently. The BT/RBT follows the teaching program by providing the specified opportunity and using the approved prompting and reinforcement procedures.
+The BT/RBT records the learner's response according to the program's data collection instructions.
+Teaching opportunities may occur during structured activities or naturally occurring everyday situations, depending on the approved program.
+5. The BT/RBT's Role in Skill Acquisition
+When implementing a skill acquisition program, the BT/RBT should:
+	•	Review the current teaching instructions.
+	•	Prepare the required materials.
+	•	Follow the specified teaching procedures.
+	•	Provide prompts as directed.
+	•	Deliver reinforcement according to the program.
+	•	Record responses accurately.
+	•	Maintain the individual's dignity and respect.
+	•	Communicate questions and concerns to the supervisor.
+BTs/RBTs should not independently create new learning objectives, change prompting procedures, alter reinforcement schedules, or modify mastery criteria.
+Any questions about the program should be directed to the supervising professional.
+6. Knowledge Check
+Question 1: What is the primary purpose of skill acquisition in ABA?
+A. To eliminate all challenging behavior.
+B. To teach new skills and develop existing abilities.
+C. To replace individualized treatment plans.
+D. To allow BTs/RBTs to independently create clinical goals.
+Correct answer: B.
+Question 2: Who is responsible for developing and overseeing individualized skill acquisition programs?
+A. The BT/RBT independently.
+B. The client's classmates.
+C. The qualified supervising professional.
+D. The client independently.
+Correct answer: C.
+Question 3: A BT/RBT is unsure how to implement a prompting procedure in a teaching program. What should they do?
+A. Create a new procedure.
+B. Skip the teaching opportunity.
+C. Ask the supervisor for clarification.
+D. Use whichever procedure seems easiest.
+Correct answer: C.
+Lesson Summary
+Skill acquisition is an important part of ABA because it focuses on teaching meaningful skills that support communication, independence, learning, and participation in everyday life.
+BTs/RBTs play an important role in implementing these programs by following supervisor instructions, providing teaching opportunities, using approved procedures, collecting accurate data, and communicating with their supervisors.
+Scope Note
+This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.

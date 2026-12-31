@@ -1,0 +1,41 @@
+BT/RBT Foundations Training
+Practical Learning Activities
+Purpose: Provide beginner learners with practical opportunities to apply foundational ABA concepts to realistic workplace scenarios.
+Activity 1: Objective vs. Subjective Documentation
+Learning objective: Learners will distinguish subjective interpretations from objective, observable behavior descriptions.
+Scenario:
+A BT instructs a client to clean up materials. The client does not begin cleaning up.
+The BT writes:
+"The child was being stubborn and did not want to listen."
+Learner task: Identify why the documentation is subjective and rewrite it using observable and measurable language.
+Expected learning:
+Learners should recognize that terms such as stubborn, angry, and difficult describe interpretations rather than directly observable actions.
+Example revision:
+"The BT instructed the client to clean up the materials. The client remained seated and did not begin picking up the materials for 30 seconds."
+This example is illustrative. Actual documentation must reflect what was observed.
+Activity 2: Describing Observable Behavior
+Learning objective: Learners will describe observable actions without assuming emotions or intentions.
+Scenario:
+A BT asks a client to clean up. The client shouts and throws two toys onto the floor.
+Learner task: Rewrite the statement "The client was angry and aggressive" using objective language.
+Example answer:
+"After the BT instructed the client to clean up, the client shouted and threw two toys onto the floor."
+Expected learning:
+Learners should document what they directly observe rather than infer the client's emotional state.
+Activity 3: Recognizing Objective Documentation
+Learning objective: Learners will identify appropriate objective descriptions.
+Question:
+Which statement is most objective?
+A. The client was frustrated.
+B. The client refused to cooperate.
+C. The client shouted and pushed the chair away from the table.
+D. The client was having a bad day.
+Correct answer: C.
+Explanation: It describes observable actions without assigning an emotional state or intention.
+Instructional Design Notes
+These activities use:
+	•	Scenario-based learning.
+	•	Active learner participation.
+	•	Application of concepts to practical situations.
+	•	Immediate explanatory feedback.
+They are designed to help beginners transfer foundational knowledge into more accurate and professional documentation practices.

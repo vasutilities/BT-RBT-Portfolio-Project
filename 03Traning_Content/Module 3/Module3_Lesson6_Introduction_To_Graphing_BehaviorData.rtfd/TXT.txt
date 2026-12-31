@@ -1,0 +1,123 @@
+
+Lesson 3.6: Introduction to Graphing Behavioral Data
+Lesson Purpose
+This lesson introduces the basic purpose and structure of graphs used in Applied Behavior Analysis (ABA). Learners will understand how behavioral data can be displayed visually and how graphs help the treatment team review changes in behavior over time.
+Learning Objectives
+By the end of this lesson, learners will be able to:
+	1	Explain why graphs are used in ABA.
+	2	Identify the basic components of a behavioral graph.
+	3	Understand how session data is represented on a graph.
+	4	Recognize basic visual patterns in graphed data.
+	5	Understand the BT/RBT's responsibility when recording and reviewing graph-related information.
+1. What Is a Graph in ABA?
+A graph is a visual representation of collected data.
+In ABA, graphs help the treatment team organize and review behavioral measurements across multiple sessions.
+Instead of reviewing only a list of numbers, a graph allows the team to see how measurements change over time.
+For example, a graph may display:
+	•	The number of times a target behavior occurs during each session.
+	•	The duration of a behavior across multiple sessions.
+	•	The number of independent responses completed by a client.
+	•	Changes in task engagement over time.
+Graphs help the supervising BCBA evaluate progress and make informed clinical decisions.
+2. Basic Components of a Graph
+A basic behavioral graph commonly includes the following components:
+A. Horizontal Axis (X-Axis)
+The horizontal axis usually represents time or successive observation sessions.
+Example:
+Session 1, Session 2, Session 3, Session 4, and Session 5.
+B. Vertical Axis (Y-Axis)
+The vertical axis represents the measured behavior or response.
+Example:
+Number of independent requests or frequency of a target behavior.
+C. Data Points
+Data points represent the recorded measurement for each observation or session.
+For example, if a client independently requests help 3 times during Session 1, the corresponding data point represents 3.
+D. Data Path
+A data path connects consecutive data points to help visualize changes across sessions.
+E. Graph Title and Axis Labels
+A graph should clearly identify what is being measured and what each axis represents.
+3. Understanding Data on a Graph
+Consider the following example.
+A BT records the number of independent requests made by a client across five sessions.
+Session
+Independent Requests
+1
+2
+2
+3
+3
+4
+4
+5
+5
+6
+The data can be displayed using a line graph.
+
+The graph shows that the recorded number of independent requests increased across the five sessions.
+This visual pattern helps the treatment team review changes in the client's recorded performance.
+4. Common Patterns Observed in Graphs
+When reviewing a graph, the treatment team may observe different patterns.
+A. Increasing Trend
+Data points generally move upward over time.
+Example: The number of independent responses increases across sessions.
+B. Decreasing Trend
+Data points generally move downward over time.
+Example: The recorded frequency of a defined target behavior decreases across sessions.
+C. Stable Pattern
+Data points remain relatively close to one another.
+Example: The recorded duration of a behavior remains approximately the same across sessions.
+D. Variable Pattern
+Data points fluctuate noticeably between sessions.
+Example: The recorded frequency changes between higher and lower values without a consistent direction.
+These patterns describe the visual characteristics of the data. They do not independently establish why behavior changed or whether an intervention caused the change.
+5. Why Are Graphs Important in ABA?
+Graphs support the treatment team's ability to:
+	•	Review behavioral measurements over time.
+	•	Identify patterns and changes.
+	•	Monitor progress toward treatment goals.
+	•	Compare measurements across different phases of an intervention when appropriate.
+	•	Communicate data visually during clinical reviews.
+The supervising BCBA considers graphed data along with other relevant information when making clinical decisions.
+6. The BT/RBT's Role in Graphing Data
+BTs/RBTs may be required to enter session measurements into an approved data collection system that automatically generates graphs.
+Their responsibilities may include:
+	•	Recording accurate session measurements.
+	•	Entering data into the approved system.
+	•	Checking that information is entered correctly.
+	•	Reporting missing or incorrect entries.
+	•	Asking the supervisor for clarification when necessary.
+BTs/RBTs should not independently modify graph data, change treatment goals, or make clinical decisions based on their own interpretation of a graph.
+Any concerns about unusual patterns or changes should be communicated to the supervising BCBA.
+Knowledge Check
+Question 1: What is the primary purpose of a graph in ABA?
+A. To replace data collection.
+B. To visually display collected data over time.
+C. To allow BTs/RBTs to change treatment goals.
+D. To eliminate the need for supervision.
+Correct Answer: B. To visually display collected data over time.
+Question 2: What does the horizontal axis (X-axis) commonly represent in a basic behavioral graph?
+A. The measured behavior.
+B. The client's diagnosis.
+C. Time or successive observation sessions.
+D. The treatment provider's opinion.
+Correct Answer: C. Time or successive observation sessions.
+Question 3: A graph shows that the number of independent responses generally increases across sessions. What pattern does this represent?
+A. Decreasing trend.
+B. Increasing trend.
+C. Stable pattern.
+D. Variable pattern.
+Correct Answer: B. Increasing trend.
+Question 4: A BT notices that a data point appears to have been entered incorrectly in the data collection system. What should the BT do?
+A. Delete the data point without informing anyone.
+B. Change the value based on personal judgment.
+C. Follow the approved correction procedure and inform the supervisor as required.
+D. Ignore the issue.
+Correct Answer: C. Follow the approved correction procedure and inform the supervisor as required.
+
+
+
+
+Scope Note
+This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.
+
+

@@ -1,0 +1,249 @@
+Module 4 Assessment: Implementing Skill Acquisition and Behavior Plans
+Assessment Instructions
+This assessment evaluates your understanding of skill acquisition and behavior support procedures in Applied Behavior Analysis (ABA).
+	•	Total questions: 20
+	•	Question format: Multiple choice
+	•	Suggested passing score: 80% (16 out of 20 correct)
+	•	Select the one best answer for each question.
+
+Section 1: Introduction to Skill Acquisition
+Question 1
+What is the primary purpose of skill acquisition in ABA?
+A. To eliminate all challenging behavior.
+B. To teach new skills and develop existing abilities.
+C. To replace individualized treatment plans.
+D. To allow BTs/RBTs to independently create clinical goals.
+Question 2
+Which of the following is an example of a communication skill targeted in a skill acquisition program?
+A. Requesting help.
+B. Avoiding all social interaction.
+C. Ignoring instructions.
+D. Leaving the learning area.
+Question 3
+Who is responsible for developing and overseeing individualized skill acquisition programs?
+A. The BT/RBT independently.
+B. The client's classmates.
+C. The qualified supervising professional.
+D. The client's peers.
+
+Section 2: Understanding and Following Skill Acquisition Programs
+Question 4
+What should a BT/RBT do before implementing a skill acquisition program?
+A. Begin teaching without reviewing instructions.
+B. Review the program and prepare the required materials.
+C. Create a new learning objective.
+D. Change the reinforcement procedure.
+Question 5
+A teaching program specifies a particular prompting procedure. What should the BT/RBT do?
+A. Use a different procedure based on personal preference.
+B. Skip prompting entirely.
+C. Follow the specified procedure.
+D. Change the procedure without consulting the supervisor.
+Question 6
+A BT/RBT notices that a learner is not responding as expected across several teaching opportunities. What is the most appropriate action?
+A. Independently change the teaching program.
+B. Stop collecting data.
+C. Record the responses accurately and communicate the observation to the supervisor.
+D. Change the mastery criteria.
+
+Section 3: Prompting and Prompt Fading
+Question 7
+What is the primary purpose of prompting?
+A. To prevent learners from responding independently.
+B. To provide assistance that supports the expected response.
+C. To replace the teaching program.
+D. To eliminate the need for data collection.
+Question 8
+A BT/RBT points toward the correct item to help a learner respond. What type of prompt is being used?
+A. Verbal prompt.
+B. Gestural prompt.
+C. Model prompt.
+D. Physical prompt.
+Question 9
+What is the purpose of prompt fading?
+A. To increase assistance indefinitely.
+B. To reduce assistance systematically as independence develops.
+C. To stop teaching the skill.
+D. To eliminate reinforcement.
+Question 10
+A BT/RBT believes a learner no longer needs a particular prompt. What should the BT/RBT do?
+A. Stop using the prompt immediately.
+B. Create a different prompt hierarchy.
+C. Follow the existing program and consult the supervisor about the observation.
+D. Stop recording prompted responses.
+
+Section 4: Understanding Reinforcement
+Question 11
+What defines reinforcement in ABA?
+A. A consequence that always makes someone happy.
+B. A consequence that increases the future likelihood of a behavior.
+C. A consequence that immediately stops a behavior.
+D. A reward given after every activity.
+Question 12
+A learner completes a task and receives access to a preferred game. Task completion increases in similar circumstances. What process does this demonstrate?
+A. Negative punishment.
+B. Positive reinforcement.
+C. Positive punishment.
+D. Negative reinforcement.
+Question 13
+A learner appropriately requests a break. The task is temporarily removed according to the approved program, and appropriate break requests increase in the future. What process does this demonstrate?
+A. Positive reinforcement.
+B. Negative reinforcement.
+C. Positive punishment.
+D. Negative punishment.
+Question 14
+What is the main difference between reinforcement and punishment?
+A. Reinforcement increases behavior, while punishment decreases behavior.
+B. Reinforcement decreases behavior, while punishment increases behavior.
+C. Both always increase behavior.
+D. Both always decrease behavior.
+
+Section 5: Teaching Procedures and Error Correction
+Question 15
+What is the primary characteristic of Discrete Trial Teaching (DTT)?
+A. Teaching occurs only during free play.
+B. Learning opportunities are presented in structured individual trials.
+C. No instructions are provided.
+D. Data collection is unnecessary.
+Question 16
+A learner requests a toy during a naturally occurring play activity. The BT/RBT follows the approved program to teach requesting. Which teaching approach does this represent?
+A. Natural Environment Teaching.
+B. Discrete Trial Teaching.
+C. Whole-interval recording.
+D. Task analysis.
+Question 17
+A learner provides an incorrect response during a teaching opportunity. What should the BT/RBT do?
+A. Create a new error-correction procedure.
+B. Follow the error-correction procedure specified in the teaching program.
+C. End the entire teaching program.
+D. Ignore the response.
+
+Section 6: Following Behavior Intervention and Support Plans
+Question 18
+What is the primary purpose of a behavior support plan?
+A. To punish every instance of challenging behavior.
+B. To provide individualized strategies for supporting behavior and teaching appropriate skills.
+C. To eliminate the need for supervision.
+D. To allow BTs/RBTs to independently change treatment procedures.
+Question 19
+In the ABC model, what does the letter A represent?
+A. Action.
+B. Assessment.
+C. Antecedent.
+D. Achievement.
+Question 20
+A BT/RBT encounters a safety situation that exceeds their training. What should they do?
+A. Attempt an unfamiliar intervention.
+B. Ignore the situation.
+C. Follow applicable safety procedures and seek appropriate assistance.
+D. Independently create a restrictive procedure.
+
+Answer Key and Explanations
+Instructor reference: Keep this section separate from the learner-facing assessment if you want learners to complete the assessment without seeing the answers.
+Question
+Correct Answer
+Explanation
+1
+B
+Skill acquisition focuses on teaching new skills and developing existing abilities.
+2
+A
+Requesting help is a functional communication skill.
+3
+C
+Qualified supervising professionals develop and oversee individualized programs.
+4
+B
+Reviewing instructions and preparing materials supports consistent implementation.
+5
+C
+BTs/RBTs must follow the approved prompting procedures.
+6
+C
+BTs/RBTs record observations accurately and communicate concerns to supervisors.
+7
+B
+Prompts provide assistance to support the expected response.
+8
+B
+Pointing toward an item is a gestural prompt.
+9
+B
+Prompt fading reduces assistance to support independent responding.
+10
+C
+Prompt changes must follow supervisor direction.
+11
+B
+Reinforcement is defined by its effect on increasing future behavior.
+12
+B
+Adding access to a preferred game following a task is positive reinforcement when the behavior increases.
+13
+B
+Removing or reducing a task following a response is negative reinforcement when the behavior increases.
+14
+A
+Reinforcement increases behavior; punishment decreases behavior.
+15
+B
+DTT uses structured individual teaching trials.
+16
+A
+NET uses naturally occurring activities to create teaching opportunities.
+17
+B
+Error correction must follow the approved teaching procedure.
+18
+B
+Behavior support plans provide individualized strategies and replacement-skill teaching.
+19
+C
+A represents the antecedent, an event or condition that occurs before behavior.
+20
+C
+Staff must follow applicable safety procedures and seek assistance when needed.
+
+Assessment Scoring
+Correct Answers
+Score
+Result
+20
+100%
+Excellent
+19
+95%
+Excellent
+18
+90%
+Excellent
+17
+85%
+Good
+16
+80%
+Suggested passing score
+15 or fewer
+Below 80%
+Review recommended
+Remediation Guidance
+Learners who score below the suggested passing score of 80% should review the lessons associated with their incorrect answers.
+Suggested review areas:
+	•	Questions 1–3: Lesson 4.1 – Introduction to Skill Acquisition.
+	•	Questions 4–6: Lesson 4.2 – Understanding and Following Skill Acquisition Programs.
+	•	Questions 7–10: Lesson 4.3 – Introduction to Prompting and Prompt Fading.
+	•	Questions 11–14: Lesson 4.4 – Understanding Reinforcement.
+	•	Questions 15–17: Lesson 4.5 – Implementing Teaching Procedures and Responding to Errors.
+	•	Questions 18–20: Lesson 4.6 – Following Behavior Intervention and Support Plans.
+After reviewing the relevant lessons, learners should complete the corresponding practice activities before attempting the assessment again.
+Module Completion Criteria
+Learners should demonstrate an introductory understanding of:
+	•	Skill acquisition and teaching programs.
+	•	Following supervisor-designed teaching procedures.
+	•	Common prompting methods and prompt fading.
+	•	Positive and negative reinforcement.
+	•	Discrete Trial Teaching and Natural Environment Teaching.
+	•	Responding to incorrect learner responses.
+	•	Following behavior intervention and support plans.
+	•	Maintaining safety, dignity, and accurate documentation.
+Scope Note: This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.

@@ -1,0 +1,80 @@
+Module 1: Introduction to Applied Behavior Analysis (ABA)
+Lesson 1.4: How a BT/RBT Participates in ABA Services
+Estimated time: 7 minutes
+Lesson Purpose
+This lesson introduces the responsibilities of a Behavior Technician (BT) and Registered Behavior Technician (RBT) when providing ABA services under the supervision of a qualified professional.
+Learning Objectives
+By the end of this lesson, learners will be able to:
+	1	Describe the basic responsibilities of a BT/RBT.
+	2	Explain the importance of following an individualized treatment plan.
+	3	Identify situations when a BT/RBT should seek supervisor guidance.
+	4	Understand the importance of accurate documentation and professional communication.
+1. What Does a BT/RBT Do?
+A Behavior Technician (BT) or Registered Behavior Technician (RBT) works directly with clients to implement behavior-analytic services under the supervision of a qualified supervisor.
+Responsibilities may include:
+	•	Implementing teaching procedures according to the treatment plan.
+	•	Supporting communication and daily living skill development.
+	•	Collecting and recording behavioral data.
+	•	Observing and documenting client responses.
+	•	Communicating relevant information to the supervising BCBA.
+	•	Maintaining professional boundaries and client confidentiality.
+An RBT is a paraprofessional who has met the Behavior Analyst Certification Board's certification requirements. A BT may have different training and employer requirements depending on the organization.
+2. Following the Individualized Treatment Plan
+Each client has individualized goals and procedures developed and overseen by the supervising BCBA.
+The BT/RBT must follow the procedures they have been trained and authorized to implement.
+For example:
+A client's treatment plan includes teaching the client to request a preferred item using a picture card.
+The BT/RBT may:
+	1	Prepare the picture card and materials.
+	2	Follow the teaching steps specified in the treatment plan.
+	3	Provide the planned opportunity for the client to communicate.
+	4	Record the required data.
+	5	Share relevant observations with the supervisor.
+The BT/RBT should not independently change teaching procedures or introduce new interventions.
+3. The Importance of Data Collection
+Data collection helps the supervising BCBA evaluate progress and make informed clinical decisions.
+Depending on the treatment plan, a BT/RBT may collect information such as:
+	•	Frequency: How many times a behavior occurred.
+	•	Duration: How long a behavior lasted.
+	•	Latency: How much time passed between an instruction or event and the beginning of a response.
+Example:
+During a session, a client requests help three times using a communication card.
+If the treatment plan requires frequency recording, the BT/RBT records three occurrences.
+Data must be accurate and based on actual observations. A BT/RBT should never guess, alter, or make up data.
+4. When Should a BT/RBT Ask for Supervisor Guidance?
+BTs and RBTs work under supervision. They are not responsible for independently designing or changing treatment plans.
+They should contact their supervisor when:
+	•	A client displays an unexpected or concerning behavior.
+	•	A treatment procedure is unclear.
+	•	A client experiences a change that may affect service delivery.
+	•	The BT/RBT is asked to perform a task they have not been trained to perform.
+	•	There are concerns about client safety.
+	•	A caregiver requests a change to the treatment plan.
+When unsure, the appropriate response is to follow established safety procedures and seek supervisor guidance.
+5. Practical Scenario
+Scenario:
+A BT is working with a client on a communication goal. The client becomes upset and throws a learning material onto the floor.
+What should the BT do?
+A. Create a new intervention independently.
+B. Ignore the treatment plan and try a different teaching strategy.
+C. Follow the applicable safety and treatment procedures, document what occurred, and communicate with the supervising BCBA.
+D. Tell the client that the behavior is unacceptable and end all future teaching activities.
+Correct Answer: C
+Feedback: BTs and RBTs must follow their training, applicable safety procedures, and individualized treatment plans. They should document relevant observations and communicate concerns to their supervisor rather than independently changing interventions.
+6. Knowledge Check
+Question:
+Which responsibility belongs to a BT/RBT?
+A. Independently diagnosing a client.
+B. Developing a new treatment plan without supervisor approval.
+C. Implementing assigned procedures and accurately recording data.
+D. Changing treatment goals whenever progress appears slow.
+Correct Answer: C — Implementing assigned procedures and accurately recording data.
+Feedback: BTs and RBTs implement assigned procedures within their training and role. Treatment planning and clinical decision-making are responsibilities of qualified supervising professionals.
+Lesson Summary
+	•	BTs and RBTs provide direct support to clients under supervision.
+	•	They implement individualized treatment procedures as trained.
+	•	They collect and document accurate data.
+	•	They communicate observations and concerns to supervisors.
+	•	They do not independently diagnose clients or change treatment plans.
+End of Lesson 1.4
+Scope Note: This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.

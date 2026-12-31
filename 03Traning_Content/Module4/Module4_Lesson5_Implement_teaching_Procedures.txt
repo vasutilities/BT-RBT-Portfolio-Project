@@ -1,0 +1,138 @@
+Module 4: Implementing Skill Acquisition and Behavior Plans
+Lesson 4.5: Implementing Teaching Procedures and Responding to Errors
+Lesson Purpose
+This lesson introduces common teaching procedures used in ABA and explains how BTs/RBTs should respond when a learner makes an error or provides an incorrect response. Learners will understand the importance of following teaching instructions, providing appropriate feedback, and recording responses accurately.
+Learning Objectives
+By the end of this lesson, learners should be able to:
+	1	Identify common teaching procedures used in ABA.
+	2	Explain the basic steps involved in structured teaching opportunities.
+	3	Recognize different types of learner responses.
+	4	Describe how to respond to errors according to an approved teaching program.
+	5	Explain the importance of accurate data collection during teaching.
+1. Understanding Teaching Procedures
+Teaching procedures are structured methods used to help individuals acquire new skills.
+The supervising professional selects teaching procedures based on the learner's needs, established goals, and assessment information.
+BTs/RBTs implement these procedures according to the instructions provided in the teaching program.
+Common teaching approaches include:
+Discrete Trial Teaching (DTT)
+Discrete Trial Teaching is a structured teaching approach in which learning opportunities are presented individually.
+A teaching trial commonly includes:
+	•	An instruction or discriminative stimulus.
+	•	An opportunity for the learner to respond.
+	•	A consequence following the response.
+	•	An intertrial interval before the next opportunity, when applicable.
+Example:
+The BT/RBT presents a picture of an apple and asks, "What is this?"
+The learner responds, "Apple."
+The BT/RBT follows the reinforcement and data collection procedures specified in the program.
+Natural Environment Teaching (NET)
+Natural Environment Teaching uses naturally occurring activities and situations to create learning opportunities.
+Example:
+During play, a learner reaches for a toy. The BT/RBT follows the approved program to create an opportunity for the learner to request the toy.
+NET connects learning opportunities with meaningful activities and everyday routines.
+Task Analysis and Chaining
+Task analysis involves breaking a complex activity into smaller, manageable steps.
+Chaining is a teaching procedure used to teach a sequence of steps.
+Example: Handwashing may involve:
+	1	Turning on the water.
+	2	Wetting hands.
+	3	Applying soap.
+	4	Rubbing hands together.
+	5	Rinsing hands.
+	6	Drying hands.
+The supervisor determines the appropriate teaching and chaining procedure for the learner.
+2. Understanding Learner Responses
+During a teaching opportunity, a learner may demonstrate different types of responses.
+Independent Correct Response
+The learner provides the expected response without additional prompting.
+Prompted Correct Response
+The learner provides the expected response after receiving assistance specified in the teaching program.
+Incorrect Response
+The learner provides a response that does not match the expected response.
+No Response
+The learner does not provide a response within the response interval specified in the program.
+BTs/RBTs should understand how each response is defined and recorded in the assigned program.
+3. Responding to Incorrect Responses
+When a learner provides an incorrect response, the BT/RBT should follow the error-correction procedure specified by the supervising professional.
+An error-correction procedure may include:
+	•	Presenting the instruction again.
+	•	Providing the specified prompt.
+	•	Demonstrating the correct response.
+	•	Giving the learner another opportunity to respond.
+	•	Recording the response according to the program.
+The specific procedure varies depending on the teaching program.
+Example:
+A learner is learning to identify colors.
+The BT/RBT presents a red card and asks, "What color is this?"
+The learner responds, "Blue."
+The BT/RBT follows the approved error-correction procedure rather than independently deciding how to respond.
+The BT/RBT should maintain a supportive and respectful interaction throughout the teaching opportunity.
+4. Understanding the Importance of Feedback
+Feedback provides information about a learner's response during instruction.
+Depending on the teaching program, feedback may include:
+	•	Specific verbal praise.
+	•	A model of the correct response.
+	•	An approved prompt.
+	•	An opportunity to try again.
+	•	Reinforcement following the specified response.
+Feedback should be delivered according to the teaching instructions.
+BTs/RBTs should avoid negative, judgmental, or discouraging language when a learner makes an error.
+5. Maintaining Consistency During Teaching
+Consistent implementation helps ensure that teaching procedures are delivered as designed.
+BTs/RBTs should:
+	•	Use the instructions specified in the program.
+	•	Follow the approved prompting procedures.
+	•	Apply the specified error-correction procedure.
+	•	Deliver reinforcement according to the program.
+	•	Record independent, prompted, incorrect, and no-response outcomes accurately.
+	•	Maintain a respectful learning environment.
+	•	Communicate unexpected patterns or concerns to the supervisor.
+If a procedure is unclear or does not appear appropriate for the current situation, the BT/RBT should seek supervisor guidance.
+6. The BT/RBT's Responsibilities
+The BT/RBT is responsible for implementing assigned teaching procedures, not independently designing or modifying clinical programs.
+This includes:
+	•	Reviewing teaching instructions before implementation.
+	•	Preparing materials.
+	•	Providing teaching opportunities as directed.
+	•	Following prompting and error-correction procedures.
+	•	Recording learner responses accurately.
+	•	Respecting learner dignity and assent.
+	•	Reporting concerns and requesting clarification when necessary.
+7. Knowledge Check
+Question 1: What is the primary characteristic of Discrete Trial Teaching (DTT)?
+A. Teaching occurs only during free play.
+B. Learning opportunities are presented in structured individual trials.
+C. No instructions are provided.
+D. Data collection is unnecessary.
+Correct answer: B.
+Question 2: A learner requests a toy during a naturally occurring play activity. The BT/RBT follows the approved program to teach requesting. Which teaching approach does this represent?
+A. Natural Environment Teaching.
+B. Discrete Trial Teaching.
+C. Whole-interval recording.
+D. Task analysis.
+Correct answer: A.
+Question 3: A learner provides an incorrect response during a teaching opportunity. What should the BT/RBT do?
+A. Create a new error-correction procedure.
+B. Follow the error-correction procedure specified in the teaching program.
+C. End the entire teaching program.
+D. Ignore the response.
+Correct answer: B.
+Question 4: What is an independent correct response?
+A. A response provided after a physical prompt.
+B. A response provided without the additional assistance defined by the program.
+C. An incorrect response.
+D. A response provided by the BT/RBT.
+Correct answer: B.
+Question 5: Why is it important to record prompted and independent responses accurately?
+A. To make all responses appear independent.
+B. To provide accurate information about the learner's performance.
+C. To eliminate supervisor involvement.
+D. To allow BTs/RBTs to change mastery criteria.
+Correct answer: B.
+Lesson Summary
+Teaching procedures provide structured and natural opportunities for individuals to develop new skills.
+Common approaches include Discrete Trial Teaching, Natural Environment Teaching, task analysis, and chaining.
+BTs/RBTs should recognize independent, prompted, incorrect, and no-response outcomes. When errors occur, they must follow the approved error-correction procedure, provide appropriate feedback, and record responses accurately.
+Consistent implementation and communication with supervisors support effective and responsible teaching.
+Scope Note
+This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.

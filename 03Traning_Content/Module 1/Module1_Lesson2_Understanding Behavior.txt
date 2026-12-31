@@ -1,0 +1,71 @@
+Module 1: Introduction to Applied Behavior Analysis (ABA)
+Lesson 1.2: Understanding Behavior
+Estimated time: 7 minutes
+Lesson Purpose
+This lesson explains what behavior means in ABA, how behavior can be observed, and why it is important for BTs and RBTs to understand behavior objectively.
+Learning Objectives
+By the end of this lesson, learners will be able to:
+	1	Explain what behavior means in ABA.
+	2	Identify examples of observable behavior.
+	3	Understand why behavior should be described clearly and objectively.
+	4	Recognize that behavior can be influenced by environmental factors.
+1. What Is Behavior?
+In ABA, behavior refers to an individual's actions that can be observed and measured.
+Behavior can include actions such as:
+	•	Speaking or making sounds.
+	•	Walking, running, or jumping.
+	•	Raising a hand.
+	•	Writing or drawing.
+	•	Requesting an item.
+	•	Throwing an object.
+	•	Moving away from an activity.
+Behavior is not limited to actions that create challenges. Positive and everyday actions, such as communicating, playing, learning, and completing tasks, are also behaviors.
+2. Observable Behavior Versus Personal Interpretation
+When working with clients, BTs and RBTs must learn to distinguish between what they actually observe and what they assume someone is thinking or feeling.
+Consider the following example:
+Scenario:
+A BT asks a child to put away the toys. The child walks away from the table without putting the toys away.
+Subjective description:
+"The child was being stubborn and refused to listen."
+This description includes personal interpretations. The words "stubborn" and "refused to listen" do not clearly describe what was observed.
+Objective description:
+"After the BT instructed the child to put away the toys, the child walked away from the table."
+This description explains what happened without making assumptions about the child's intentions.
+3. Why Is Objective Observation Important?
+Objective observation helps BTs and RBTs:
+	•	Record accurate information about client behavior.
+	•	Communicate clearly with supervising BCBAs.
+	•	Identify patterns in behavior.
+	•	Support data-based clinical decisions.
+	•	Monitor progress toward individualized goals.
+Accurate documentation is important because supervisors rely on recorded observations and data when reviewing treatment progress.
+4. Behavior and the Environment
+Behavior can be influenced by events and conditions in the surrounding environment.
+For example:
+A child is working on a puzzle. The BT presents another activity, and the child pushes the puzzle away.
+The BT should record the relevant events and the observable action rather than assume why the child pushed the puzzle away.
+Environmental factors that may be relevant include:
+	•	Instructions or requests.
+	•	Changes in activities.
+	•	Availability of preferred items.
+	•	Interactions with other people.
+	•	Changes in the surrounding environment.
+A BT or RBT should follow the individualized treatment plan and communicate relevant observations to the supervising BCBA. They should not independently determine the function of a behavior or change intervention procedures.
+5. Knowledge Check
+Scenario:
+A child is sitting at a table. When the BT presents a worksheet, the child shouts and pushes the worksheet onto the floor.
+Which statement is the most objective description?
+A. The child was angry and uncooperative.
+B. The child did not like the worksheet.
+C. The child shouted and pushed the worksheet onto the floor.
+D. The child was trying to avoid work.
+Correct Answer: C — The child shouted and pushed the worksheet onto the floor.
+Feedback: This answer describes actions that can be directly observed. The other answers make assumptions about the child's feelings, preferences, or intentions.
+Lesson Summary
+	•	Behavior includes observable actions that can be measured.
+	•	Behavior can include communication, learning, social interaction, and everyday activities.
+	•	Objective descriptions focus on what actually happened.
+	•	Environmental events may be relevant when observing behavior.
+	•	BTs and RBTs document observations accurately and share relevant information with their supervising BCBA.
+End of Lesson 1.2
+Scope Note: This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.

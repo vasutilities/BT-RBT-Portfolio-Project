@@ -1,0 +1,129 @@
+Module 3: Behavior Data Collection and Documentation
+Lesson 3.1: Introduction to Data Collection in ABA
+Estimated time: 10–12 minutes
+Lesson Purpose
+This lesson introduces the importance of data collection in Applied Behavior Analysis (ABA). Learners will understand why behavioral observations must be recorded systematically and how accurate data helps supervising behavior analysts evaluate client progress and make informed clinical decisions.
+Learning Objectives
+By the end of this lesson, learners will be able to:
+	1	Explain what data collection means in ABA.
+	2	Identify why behavioral data is important.
+	3	Describe the BT/RBT's responsibility in collecting data.
+	4	Differentiate between observations and assumptions.
+	5	Recognize the importance of accurate and consistent data recording.
+
+1. What Is Data Collection in ABA?
+Data collection in ABA is the systematic process of observing, measuring, and recording information about a client's behavior and progress during services.
+BTs and RBTs collect data according to the instructions provided in the client's treatment plan and under appropriate supervision.
+Data may include information about:
+	•	How often a behavior occurs.
+	•	How long a behavior lasts.
+	•	How quickly a client responds to an instruction.
+	•	Whether a client completes a particular skill.
+	•	The level of assistance required to complete an activity.
+Data collection helps create an objective record of what happens during a session.
+2. Why Is Data Collection Important?
+Behavioral data helps supervising behavior analysts understand whether interventions and teaching procedures are producing the intended outcomes.
+Data collection supports:
+	•	Monitoring client progress.
+	•	Identifying changes in behavior over time.
+	•	Evaluating skill development.
+	•	Identifying patterns in behavioral responses.
+	•	Supporting clinical decision-making.
+	•	Communicating relevant information among team members.
+Example:
+A client is working on independently following a one-step instruction.
+During several sessions, the RBT records whether the client completes the instruction independently or requires prompting.
+Over time, the supervising behavior analyst can review the recorded information to evaluate the client's progress.
+Without consistent data, it becomes difficult to determine whether the client's performance is changing.
+3. The BT/RBT's Responsibility in Data Collection
+BTs and RBTs are responsible for collecting and recording data according to their assigned procedures.
+Their responsibilities may include:
+	•	Reviewing the data collection instructions.
+	•	Observing the specified behaviors.
+	•	Recording information accurately.
+	•	Using the measurement methods assigned by the supervisor.
+	•	Completing session documentation.
+	•	Reporting relevant observations or concerns.
+	•	Asking for clarification when unsure how to record information.
+BTs and RBTs should not independently change measurement procedures or modify treatment goals.
+4. Observation Versus Assumption
+One of the most important skills in ABA data collection is distinguishing between observable information and personal interpretation.
+Observation: Describes something that can be directly seen or heard.
+Assumption: Describes an interpretation, opinion, or conclusion that may not be directly supported by observation.
+Example:
+Situation: A BT instructs a client to put away the toys. The client pushes the toys off the table and does not begin cleaning up.
+Subjective statement
+Objective observation
+The client was angry.
+The client pushed the toys off the table.
+The client was being difficult.
+The client did not begin putting away the toys following the instruction.
+The client refused because they were lazy.
+The client did not initiate the requested activity.
+Objective observations provide clearer information for data collection and clinical review.
+5. Accuracy and Consistency in Data Collection
+Accurate data collection requires attention to detail and consistent application of the assigned measurement procedures.
+Common data collection mistakes include:
+	•	Recording information from memory rather than at the appropriate time.
+	•	Forgetting to record an observed behavior.
+	•	Recording assumptions instead of observable information.
+	•	Using inconsistent measurement procedures.
+	•	Guessing when information is unclear.
+	•	Changing recorded information without following correction procedures.
+If a technician is uncertain about how to record an event, they should seek clarification from the supervisor.
+6. Practical Scenario
+Scenario:
+During a session, a client is instructed to complete a matching activity.
+The client completes three matching items independently, requires verbal prompting for two items, and leaves the table before completing the remaining items.
+Which statement provides the most useful objective information?
+A. The client was not interested in learning.
+B. The client performed poorly because they were distracted.
+C. The client independently completed three matching items, required verbal prompts for two items, and left the table before completing the remaining items.
+D. The client did not cooperate with the activity.
+Correct Answer: C
+Feedback:
+Objective information describes observable performance and the level of assistance provided. It avoids assumptions about motivation, emotions, or intentions.
+7. Knowledge Check
+Question 1:
+What is the primary purpose of collecting behavioral data in ABA?
+A. To form personal opinions about client behavior.
+B. To systematically measure and record information about behavior and progress.
+C. To compare clients with one another.
+D. To replace supervisor observations.
+Correct Answer: B
+Question 2:
+Which statement is an objective observation?
+A. The client was frustrated.
+B. The client wanted attention.
+C. The client threw two blocks onto the floor.
+D. The client was intentionally disruptive.
+Correct Answer: C
+Question 3:
+An RBT is unsure how to record a particular behavior using the assigned measurement procedure. What should the RBT do?
+A. Guess the appropriate recording method.
+B. Ignore the behavior.
+C. Seek clarification from the supervisor.
+D. Create a new measurement method.
+Correct Answer: C
+Question 4:
+Why is consistency important in data collection?
+A. It allows technicians to change procedures whenever necessary.
+B. It helps ensure information is recorded using the assigned procedures over time.
+C. It eliminates the need for supervision.
+D. It allows technicians to estimate client performance.
+Correct Answer: B
+
+8. Lesson Summary
+By completing this lesson, learners should understand:
+	•	Data collection is the systematic recording of behavioral information.
+	•	Behavioral data supports monitoring client progress and clinical decision-making.
+	•	BTs and RBTs must follow assigned data collection procedures.
+	•	Objective observations are different from subjective assumptions.
+	•	Accurate and consistent recording is essential.
+	•	Questions about data collection procedures should be directed to the supervisor.
+
+References and Further Reading
+	1	Behavior Analyst Certification Board (BACB). RBT Test Content Outline. https://www.bacb.com/rbt/
+	2	Behavior Analyst Certification Board (BACB). RBT Ethics Code (2.0). https://www.bacb.com/wp-content/uploads/2022/01/RBT-Ethics-Code-240830-a.pdf
+Scope Note: This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.
+End of Lesson 3.1

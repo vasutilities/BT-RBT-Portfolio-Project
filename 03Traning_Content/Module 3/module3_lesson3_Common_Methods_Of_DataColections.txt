@@ -1,0 +1,100 @@
+
+Module 3: Data Collection and Measurement in ABA
+Lesson 3.3: Common Methods of Data Collection
+Lesson Purpose
+This lesson introduces common data collection methods used in Applied Behavior Analysis (ABA). Learners will understand how frequency, duration, latency, and interval recording are used to measure observable behavior.
+Learning Objectives
+By the end of this lesson, learners will be able to:
+	1	Identify common data collection methods used in ABA.
+	2	Describe frequency, duration, and latency recording.
+	3	Differentiate between whole-interval and partial-interval recording.
+	4	Recognize when different measurement methods may be used.
+	5	Understand the importance of following the data collection instructions provided by the supervising BCBA.
+1. What Is Data Collection?
+Data collection is the systematic recording of information about a client's behavior during a session.
+In ABA, data helps the treatment team monitor progress, evaluate intervention effectiveness, and make informed decisions.
+BTs and RBTs are responsible for collecting accurate data according to the instructions and procedures provided by their supervisor.
+2. Frequency Recording
+Frequency recording measures how many times a specific behavior occurs during an observation period.
+It is useful when a behavior has a clear beginning and end and can be counted.
+Example:
+During a 30-minute session, a client raises their hand 6 times.
+The recorded frequency is 6.
+Other examples may include:
+	•	Number of times a client requests help.
+	•	Number of times a client throws an object.
+	•	Number of times a client independently completes a task.
+Important: Count each occurrence according to the behavior's operational definition.
+3. Duration Recording
+Duration recording measures how long a behavior lasts.
+It is useful when the length of time a behavior continues is important.
+Example:
+A client engages in crying from 10:05 AM until 10:08 AM.
+The recorded duration is 3 minutes.
+Other examples may include:
+	•	Time spent engaging in a task.
+	•	Length of a crying episode.
+	•	Time spent participating in an activity.
+Important: Follow the supervisor's instructions for when to start and stop the timer.
+4. Latency Recording
+Latency recording measures the amount of time between an instruction or event and the beginning of the client's response.
+Example:
+A BT gives the instruction, "Please sit at the table."
+The client sits down 12 seconds later.
+The recorded latency is 12 seconds.
+Other examples may include:
+	•	Time between an instruction and beginning a task.
+	•	Time between a request and the client's response.
+Important: Latency measures the time before a response begins, not how long the response lasts.
+5. Interval Recording
+Interval recording divides an observation period into smaller time intervals. The observer records whether the target behavior occurred according to the selected recording method.
+Two common types are:
+A. Partial-Interval Recording
+A behavior is recorded if it occurs at any point during the interval, even if it happens briefly.
+Example:
+A 10-second interval is used. If the target behavior occurs for 2 seconds during that interval, the interval is recorded as an occurrence.
+B. Whole-Interval Recording
+A behavior is recorded only if it occurs throughout the entire interval.
+Example:
+A 10-second interval is used. The target behavior must continue for all 10 seconds for the interval to be recorded as an occurrence.
+Important Difference:
+	•	Partial interval: Behavior occurs at any time during the interval.
+	•	Whole interval: Behavior occurs throughout the entire interval.
+6. Choosing the Correct Data Collection Method
+Different behaviors and treatment goals require different measurement methods.
+Method
+What It Measures
+Frequency
+Number of times a behavior occurs
+Duration
+How long a behavior lasts
+Latency
+Time before a response begins
+Partial interval
+Whether behavior occurs at any point during an interval
+Whole interval
+Whether behavior occurs throughout the entire interval
+The BT/RBT should not independently choose or change the measurement method. They must follow the data collection procedure established by the supervising BCBA.
+7. Why Accurate Data Collection Matters
+Accurate data collection helps the treatment team:
+	•	Monitor changes in behavior over time.
+	•	Identify progress toward treatment goals.
+	•	Evaluate whether interventions are effective.
+	•	Communicate objective information to supervisors.
+	•	Support clinical decision-making.
+Incorrect, incomplete, or inconsistent data can affect how the treatment team understands a client's progress.
+Knowledge Check
+Question 1: Which data collection method measures the number of times a behavior occurs?
+A. Duration B. Frequency C. Latency D. Whole interval
+Correct Answer: B. Frequency
+Question 2: A client begins crying and continues for 4 minutes. Which method measures this?
+A. Frequency B. Latency C. Duration D. Partial interval
+Correct Answer: C. Duration
+Question 3: A BT gives an instruction, and the client responds 8 seconds later. Which measurement is being recorded?
+A. Latency B. Frequency C. Duration D. Whole interval
+Correct Answer: A. Latency
+Question 4: In partial-interval recording, when is an interval scored as an occurrence?
+A. Only when the behavior occurs throughout the entire interval. B. When the behavior occurs at any point during the interval. C. Only when the behavior occurs at the end. D. Only when the behavior occurs more than once.
+Correct Answer: B. When the behavior occurs at any point during the interval.
+Scope Note
+This material is for introductory education. It does not replace BACB requirements, required RBT training, competency assessment, certification, employer onboarding, or supervision. Consult current BACB publications and applicable employer policies.
